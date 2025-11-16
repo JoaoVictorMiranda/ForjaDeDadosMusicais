@@ -1,0 +1,33 @@
+.music-card {
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: sans-serif;
+
+    h1 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+    }
+
+    p {
+        margin: 4px 0;
+
+        span {
+            font-weight: bold;
+        }
+    }
+
+    .stats {
+        display: flex;
+        gap: 10px;
+        margin: 8px 0;
+
+        p {
+            flex: 1;
+            padding: 6px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            text-align: center;
+        }
+    }
+}
